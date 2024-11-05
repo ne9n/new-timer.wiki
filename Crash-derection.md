@@ -1,4 +1,4 @@
-### Crash protection
+### Overview
 Acclermotoer is used to tell if the airplane hits the ground while the motor is on and shuts it off to prevent smoking a motor
 
 ### Bad launch protection
