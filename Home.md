@@ -29,13 +29,16 @@ Z=axis is yaw  X-axis  is pitch Y-axis is roll
 
 
 
-### In expert mode, an accelerometer can trim speed based on pitch and roll angle.
+### In expert mode, 
+an accelerometer can trim speed based on pitch and roll angle.
 
 The transfer function is {{{
 
-### In the trainer model, the accelerometer shuts off the motor when the airplane's angle vectors are inconsistent with the flight path.  
+### In the trainer model, 
+the accelerometer shuts off the motor when the airplane's angle vectors are inconsistent with the flight path.  
 
-### In any flight mode, if the yaw angle suddenly increases, it is considered a crash
+### In any flight mode, 
+if the yaw angle suddenly increases, it is considered a crash
 If the yaw angle stops changing, in the post-take mode the airplane has crashed
 if during takeoff mode the pitch angle changes suddenly, the aircraft has nosed over or had a bad launch 
 
