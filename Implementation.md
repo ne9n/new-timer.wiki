@@ -14,12 +14,15 @@ Resets execute state machine to ready
 
 ## Very Long press 5 seconds 
 Inits the system first time
-Sets up eeprom and default values 
+Sets up EEPROM and default values 
 
 ## short press
 In execute mode the system
 
 in configure mode moves between profiles 
+
+## double click
+Writes any values to EEPROM that have changed, mostly the profile index and any performance data
 
 
 
