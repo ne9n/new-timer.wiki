@@ -29,9 +29,9 @@ Writes any values to EEPROM that have changed, mostly the profile index and any 
 
 
 #flight profile
-### Wait   
+## Wait   
 top state waiting for you to press 
-LED pattern 
+###LED pattern 
 Red blinknig slow 
 Green / Yellow profilec slected 
 G off, Y off profile 1
@@ -39,32 +39,33 @@ G on  Y off  profile 2
 G off Y on   Profile 3
 G on  y off  Profile 4 
 
-Short press exits this state
+### exit
+Short press this state
 
-### armed 
+## armed 
 This is to give time to walk out to the airplane 
-Entry: short press from armed
-Exit: armtime exceeded or long press 
-LED patthern: chasing 
+###Entry: short press from armed
+###Exit: armtime exceeded or long press 
+### LED pattern: chasing 
 Speed : 0
 
-### takeoff ramp 
-Entry: armed state
-Exit:  speed = takeoff speed,  long press
-LED pattern: flashing green 
+## takeoff ramp 
+###Entry: armed state
+### Exit:  speed = takeoff speed,  long press
+### LED pattern: flashing green 
 Speed : ramping up from 0 to user profile takeoff speed
 { some work here this is a ++ each time
 
-### takeoff
-Entry : takeoff ramp
-Exit : takeoff time exceeded, long press, crash 
+## takeoff
+### Entry: takeoff ramp
+### Exit : takeoff time exceeded, long press, crash 
 LED pattern:  Green steady 
 Speed:  User profile takeoff speed
 
-### fly
-Entry :  takeoff 
-Exit :  fly time exceeded, long press , crash
-LED pattern: debug state, exit ste of crash 
+## fly
+### Entry:  takeoff 
+### Exit:  fly time exceeded, long press , crash
+### LED pattern: debug state, exit ste of crash 
 
 
  
