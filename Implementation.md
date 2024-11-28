@@ -7,7 +7,7 @@
 #include <ezLED.h>
 #include "ADebouncer.h" 
 
-# Botton operation
+# Button operation
 ## Long press, 
 swaps between configure and execute mode.  
 Resets execute state machine to ready 
