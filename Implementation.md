@@ -18,14 +18,20 @@ soft reset
 Inits the system first time
 Sets up EEPROM and default values 
 
+Maybe onlfrom menu? 
+calibrates MEMS sensor 
+and sweeps ESC to range check it
+
 
 ## short press
 In execute mode the system
 
-in configure mode moves between profiles 
+in configure mode moves between profiles
 
 ## double click
 Writes any values to EEPROM that have changed, mostly the profile index and any performance data
+
+
 
 
 #flight profile
