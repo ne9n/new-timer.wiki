@@ -12,5 +12,6 @@ If the controller detects a large change in the yaw angle, it will stop the moto
 
 ### Pilot shut off
 a quick full-up elevator will shut off the motor in trainer mode.  
+3 hard pulls on the handle will shut of the motor
 
 The pit crew can shut off the motor with a quick yaw or roll of the airplane
