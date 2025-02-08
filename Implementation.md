@@ -38,10 +38,10 @@ Writes any values to EEPROM that have changed, mostly the profile index and any 
 
 #flight profile
 ## Wait   
-top state waiting for you to press 
+top state waiting for you to press start
 ### LED pattern 
-Red blinknig slow 
-Green / Yellow profilec slected 
+Red blinking slow 
+Green / Yellow profiles selected 
 G off, Y off profile 1
 G on  Y off  profile 2
 G off Y on   Profile 3
