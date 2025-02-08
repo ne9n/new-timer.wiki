@@ -11,7 +11,8 @@
 ## Long press, 
 swaps between configure and execute mode.  
 Resets execute state machine to ready 
-A loon press is about 2 seconds long 
+A long press is about 2 seconds long 
+
 
 ## Very Long press 5 seconds 
 
